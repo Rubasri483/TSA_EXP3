@@ -19,6 +19,7 @@ Google collab.
 4. Store the results in an array
 5. Represent the result in graphical representation as given below.
 ### PROGRAM:
+```
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -52,7 +53,7 @@ plt.xlabel('Lag')
 plt.ylabel('Autocorrelation')
 plt.grid(True)
 plt.show()
-
+```
 ### OUTPUT:
 <img width="739" height="436" alt="image" src="https://github.com/user-attachments/assets/5c8491a5-e13d-4d64-b1f8-d2bfe59d3742" />
 
